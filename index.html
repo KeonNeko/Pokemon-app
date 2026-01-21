@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ポケモン世代別進捗管理クイズ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="header">
+        <h1>ポケモン進捗管理クイズ</h1>
+        
+        <div id="progress-board">
+            <p style="margin:5px 0; font-weight:bold; font-size:0.9rem;">世代別達成度：</p>
+            <div id="gen-stats-container" class="stats-grid">
+                </div>
+        </div>
+
+        <div id="generation-selector">
+            <p style="margin:5px; font-size:0.8rem;">出題対象を選択：</p>
+            <div id="checkbox-group">
+                </div>
+        </div>
+
+        <div class="mode-selector">
+            <label><input type="radio" name="mode" value="unseen" checked> 未確認のみ</label>
+            <label><input type="radio" name="mode" value="all"> 全ランダム</label>
+        </div>
+
+        <div class="controls">
+            <button id="show-all-btn">こたえをみる</button>
+            <button id="next-all-btn">つぎの10体へ</button>
+            <button id="reset-btn">記録リセット</button>
+        </div>
+    </div>
+    <div id="pokemon-grid" class="grid-container"></div>
+    <script src="script.js"></script>
+</body>
+</html>
